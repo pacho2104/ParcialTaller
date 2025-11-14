@@ -1,0 +1,55 @@
+
+ PATRICK GARCIA ABANTO 0002190341
+
+---------POSTGRESQL-------------------
+
+CREATE TABLE producto (
+    id_producto SERIAL PRIMARY KEY,
+    nombre VARCHAR(100) NOT NULL,
+    precio NUMERIC(10,2) NOT NULL
+);
+
+
+INSERT INTO producto (nombre, precio) VALUES
+('Laptop Lenovo', 2500.50),
+('Mouse Inalámbrico', 35.90),
+('Teclado Mecánico', 150.00),
+('Monitor Samsung 24"', 780.00),
+('Audífonos Bluetooth', 120.99);
+
+---------MYSQL----------------------------
+
+
+CREATE TABLE operacion (
+    idOperacion INT AUTO_INCREMENT PRIMARY KEY,
+    idCliente INT NOT NULL,
+    tipoOperacion VARCHAR(100) NOT NULL,
+    total DECIMAL(10,2) NOT NULL
+);
+
+
+
+INSERT INTO operacion (idCliente, tipoOperacion, total) VALUES
+(1, 'COMPRA', 150.75),
+(2, 'VENTA', 320.00),
+(3, 'RETIRO', 50.00),
+(1, 'DEPOSITO', 500.90),
+(4, 'COMPRA', 89.99);
+
+-----------------MONGODB-------------------------
+
+
+_id
+691688a56e44a45bb2c76507
+idUsuario
+"1"
+nombre
+"Patrick"
+clave
+"123456"
+
+
+
+
+
+
